@@ -1,16 +1,16 @@
-export_utc: 2026-11-28 18:07:02 UTC
+export_utc: 2026-11-28 19:07:01 UTC
 
 filas por archivo (sin encabezado):
         44  metrics/backtests.csv
-     19392  metrics/balances.csv
+     19464  metrics/balances.csv
         12  metrics/bots.csv
-       390  metrics/decisions.csv
+       391  metrics/decisions.csv
          0  trades/freqtrade/orders.csv
          0  trades/freqtrade/trades.csv
         32  trades/ft-nf-1h/orders.csv
         15  trades/ft-nf-1h/trades.csv
-        67  trades/ft-nf-30m/orders.csv
-        31  trades/ft-nf-30m/trades.csv
+        68  trades/ft-nf-30m/orders.csv
+        32  trades/ft-nf-30m/trades.csv
          0  trades/ft-nf-4h/orders.csv
          0  trades/ft-nf-4h/trades.csv
          0  trades/ft-v3a-1h/orders.csv
