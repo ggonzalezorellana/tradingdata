@@ -1,2 +1,3 @@
 id,ft_trade_id,ft_order_side,ft_pair,ft_is_open,ft_amount,ft_price,ft_cancel_reason,order_id,status,symbol,order_type,side,price,average,amount,filled,remaining,cost,stop_price,order_date,order_filled_date,order_update_date,funding_fee,ft_fee_base,ft_order_tag
 1,1,buy,NEAR/USDT,0,4.940927511345428,3.512,,dry_run_buy_NEAR/USDT_3ebc1a71-3791-43bb-9eb1-67025030628d,closed,NEAR/USDT,limit,buy,3.512,3.512,4.9,4.9,0.0,17.2088,,2026-12-03 16:00:02.437000,2026-12-03 16:00:06.098000,2026-12-03 16:00:06.098794,0.0,,
+2,1,sell,NEAR/USDT,0,4.9,2.95,,dry_run_sell_NEAR/USDT_a8b02534-93cf-468b-b1ad-4f3b48126bf6,closed,NEAR/USDT,limit,sell,2.95,2.95,4.9,4.9,0.0,14.455000000000002,,2026-12-04 22:47:16.910000,2026-12-04 22:47:26.876000,2026-12-04 22:47:26.876946,0.0,,stop_loss
